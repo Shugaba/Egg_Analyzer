@@ -1,0 +1,16 @@
+streamlit
+tensorflow==2.16.1
+keras
+numpy
+pandas
+opencv-python
+Pillow
+matplotlib
+scikit-learn
+reportlab
+plotly
+bcrypt
+sqlalchemy
+albumentations
+tqdm
+openpyxl

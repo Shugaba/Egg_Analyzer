@@ -1,0 +1,117 @@
+/* ===========================
+   GENERAL
+=========================== */
+
+.main {
+    background-color: #F5F7FA;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.main-title{
+    font-size:42px;
+    font-weight:bold;
+    color:#1E3A8A;
+}
+
+.subtitle{
+    color:#555;
+    font-size:18px;
+}
+
+/* ===========================
+   DASHBOARD CARDS
+=========================== */
+
+.metric-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+    text-align:center;
+    transition:.3s;
+}
+
+.metric-card:hover{
+    transform:translateY(-5px);
+}
+
+.metric-title{
+    color:#666;
+    font-size:18px;
+}
+
+.metric-value{
+    font-size:40px;
+    font-weight:bold;
+    color:#2563EB;
+}
+
+/* ===========================
+   USER CARD
+=========================== */
+
+.user-card{
+
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #1E40AF
+    );
+
+    color:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    margin-bottom:25px;
+}
+
+/* ===========================
+   CHARTS
+=========================== */
+
+.chart-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 6px 12px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   HISTORY TABLE
+=========================== */
+
+.history-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#1F2937;
+
+}
+
+section[data-testid="stSidebar"] *{
+
+    color:white;
+
+}
